@@ -25,7 +25,7 @@ Using AI as my creative and development partner, I created:
 
 **Status:** Printed journal preparing for launch. Digital app prototype developed.
 
-[Explore Daily Two Journal](https://dailytwojournal.com) · [Read the case study](projects/daily-two-journal/README.md) · [View source code excerpt](projects/daily-two-journal/journal-storage.js)
+[Explore Daily Two Journal](https://dailytwojournal.com) · [GitHub repository and full prototype source](https://github.com/Liagolledge/daily-two-journal) · [Read the case study](projects/daily-two-journal/README.md)
 
 ### Other projects
 
